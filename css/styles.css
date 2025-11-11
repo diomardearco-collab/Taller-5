@@ -1,0 +1,178 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background-color: #0b0f19;
+  color: #f1f5f9;
+}
+
+
+.header {
+  background: #111827;
+  color: #f9fafb;
+  text-align: center;
+  padding: 30px 10px;
+  border-bottom: 2px solid #f97316;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.api-badge {
+  background: #f97316;
+  color: #111827;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #9ca3af;
+  margin-top: 6px;
+}
+
+
+.main {
+  padding: 30px 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+
+.characters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.character-card {
+  background: #1f2937;
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: center;
+  padding: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid #374151;
+}
+
+.character-card:hover {
+  transform: translateY(-6px);
+  background: #111827;
+  border-color: #f97316;
+  box-shadow: 0 0 20px rgba(249, 115, 22, 0.3);
+}
+
+.card-image {
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card-image img {
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.card-body h2 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+  color: #fef3c7;
+}
+
+.card-body p {
+  font-size: 13px;
+  color: #d1d5db;
+}
+
+.details-btn {
+  margin-top: 10px;
+  background: #f97316;
+  color: #111827;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.details-btn:hover {
+  background: #fb923c;
+  transform: translateY(-2px);
+}
+
+
+.pagination {
+  margin-top: 30px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.pagination button {
+  background: #f97316;
+  border: none;
+  color: #111827;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pagination button:hover {
+  background: #fb923c;
+}
+
+.pagination button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+#pageInfo {
+  color: #d1d5db;
+}
+
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #9ca3af;
+  border-top: 1px solid #1f2937;
+}
+
+
+.header {
+  background: #111827;
+  color: #f9fafb;
+  text-align: center;
+  padding: 30px 10px;
+  border-bottom: 2px solid #f97316;
+}
+
+.subtitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: #facc15;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
